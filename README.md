@@ -1,2 +1,26 @@
-# playwright-ecommerce-automation
-Playwright &amp; Python based automation framework for e-commerce workflow testing. Implemented Page Object Model (POM), Data-Driven Testing with Pytest, automated assertions, and stable locator strategies. Covers login, cart, checkout, and order validation scenarios with end-to-end UI automation.
+# E-Commerce UI Automation – Playwright & Python
+
+Automation framework developed using Playwright, Python, and Pytest for end-to-end e-commerce workflow testing.
+
+## Features
+- Login validation
+- End-to-end checkout testing
+- Data-driven testing using JSON
+- Page Object Model (POM)
+- Automated assertions using Playwright expect
+- Stable locators using data-test attributes
+
+## Tools & Technologies
+- Playwright
+- Python
+- Pytest
+- JSON
+- GitHub
+
+## Project Structure
+- pages/
+- tests/
+- data/
+
+## Author
+Muhammad Usman Yameen
